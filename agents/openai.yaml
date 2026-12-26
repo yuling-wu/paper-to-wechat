@@ -1,0 +1,4 @@
+interface:
+  display_name: "把论文写成公众号文章"
+  short_description: "从一篇论文里挑出最值得讲的实验，写成自然、准确的中文科普推文"
+  default_prompt: "用 $paper-to-wechat 把这篇论文讲给没学过这个专业的朋友听。写成公众号文章，附上配图建议和原文出处。"
